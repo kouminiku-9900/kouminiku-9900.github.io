@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Privacy policy | VFD 16-Bar Watch Face · VFD 16-Bar Artwork</title>
+<style>
+*{box-sizing:border-box}
+html{color-scheme:light dark;background:#f6f9f9;color:#132929;font:100%/1.75 system-ui,-apple-system,sans-serif;overflow-wrap:anywhere}
+body{max-width:46rem;margin:auto;padding:0 clamp(1rem,5vw,2.5rem)}
+header,footer{padding:1.25rem 0}
+header{border-bottom:.15rem solid #10736e}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.1rem;align-items:center}
+nav a{padding:.3rem 0}
+a{color:#006c69;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid currentColor;outline-offset:.2rem}
+[aria-current]{font-weight:750;color:inherit;text-decoration:none}
+h1,h2{line-height:1.4;text-wrap:balance}
+h1{font-size:clamp(1.55rem,4.6vw,2.25rem);margin:1.35rem 0 .5rem;letter-spacing:-.025em}
+h2{font-size:1.18rem;margin:0 0 .5rem}
+section{border-top:1px solid #bdcfce;margin-top:1.5rem;padding-top:1.35rem}
+p,ol{margin:.65rem 0}
+ol{padding-inline-start:1.6rem}
+li{margin:.5rem 0}
+li::marker{color:#006c69;font-weight:bold}
+footer{border-top:1px solid #bdcfce;margin:2rem 0;color:#435f61}
+.meta,footer{font-size:.9rem}
+.meta{color:#435f61}
+@media(prefers-color-scheme:dark){html{background:#0d181b;color:#eff9f8}a,li::marker{color:#86e7db}header{border-color:#68d9cb}section,footer{border-color:#3f5456}.meta,footer{color:#b4cbcb}}
+</style>
+</head>
+<body>
+<header id="top">
+<nav aria-label="Pages and language"><a href="support.html">Support</a> <a href="privacy.html" aria-current="page">Privacy</a> <a href="sales.html">Purchase terms</a> <a href="privacy-ja.html" lang="ja" hreflang="ja">日本語</a></nav>
+</header>
+<main>
+<h1>Privacy policy</h1>
+<p class="meta">Updated 14 December 2026</p>
+<p>This policy covers VFD 16-Bar Watch Face for Wear OS, the optional VFD 16-Bar Artwork app for Android phones and watches, and their support pages.</p>
+<section>
+<h2>Who handles your information</h2>
+<p>Keidai Matsuda of Alchemis Matsuda Engineering (developer name kouminiku-9900) in Japan is the controller for support and purchase records. For privacy questions or deletion requests, email <a href="mailto:kouminiku@gmail.com">kouminiku@gmail.com</a>. See our <a href="https://alchemis-matsuda.kouminiku.chatgpt.site/about-en">business contact details</a>.</p>
+</section>
+<section>
+<h2>What the watch face uses</h2>
+<p>The face displays time, date, day of the week and battery level from the watch, using your display preferences. If you select a source for the optional image slot, the face can also display its image. The face does not send this information to the developer.</p>
+<p><strong>The 16 bars simulate a spectrum display. They do not react to sound or music.</strong> Neither app accesses the microphone or playback audio, records sound or analyzes audio. You do not need an account with the developer. Both apps are free of ads, developer analytics and tracking.</p>
+</section>
+<section>
+<h2>Images you select on your phone</h2>
+<p>Adding artwork is optional. The companion reads only the static SVG you choose in the Android file picker. It checks the file and renders a 512 × 128 pixel PNG on your phone. If you choose a cloud file, your file provider may download it.</p>
+<p>The preview stays in memory during your session. The companion does not permanently store the source SVG or its location, or send either to the watch. The original file stays where you saved it.</p>
+</section>
+<section>
+<h2>Sync and who can see your image</h2>
+<p>When you tap “Send to watch”, the phone passes the PNG, a flag indicating whether an image is present and a revision number to the Wear OS Data Layer in Google Play services. The app keeps a revision number based on the device clock to prevent older updates from replacing newer ones. Sync can reach multiple compatible watches on the same Wear OS network.</p>
+<p>Sync uses an encrypted Bluetooth connection and may also pass through Google’s cloud. Cloud transfers are end-to-end encrypted. Sync data may be backed up to the cloud even when Bluetooth is connected. See Google’s explanations of <a href="https://developer.android.com/training/wearables/data/overview">transport and encryption</a> and <a href="https://developer.android.com/training/wearables/data/client-types">data persistence</a>.</p>
+<p>The developer runs no sync server and receives none of the images you select or sync. The watch companion keeps the received image in private app storage. When you select it as a complication source, Wear OS provides the image to that watch face. This may include other watch faces. People who see your watch can also see the image. Avoid using sensitive artwork.</p>
+</section>
+<section>
+<h2>Retention and removal</h2>
+<p>The latest sync data persists until replaced or cleared. “Clear on watch” removes only the copy stored by the app on that watch. “Reload from phone” can restore the image if it is still available through sync.</p>
+<p>To clear the synchronized image, tap “Clear artwork” on your phone. The app sends an empty state and a new revision number. Each watch removes the image when it receives this update. A queued update does not confirm delivery. Reconnect any offline watches and check each watch.</p>
+<p>The apps may retain a revision number and a cleared state to prevent an old image from reappearing. You can clear local app data in each device’s settings. An image still available through sync may return. Delete your original SVG separately at its source. The sync provider manages retention and deletion of its caches and backups. The developer cannot remotely erase images on your devices or in the sync service.</p>
+</section>
+<section>
+<h2>Purchases and platform services</h2>
+<p>Google Play handles payment and purchase history for the paid watch face. For order support, refunds and accounting, the developer may consult order details provided by Google Play, such as the order ID, item, date, amount, region, payment and refund status. The apps do not collect card numbers or Google Account passwords. Uninstalling the apps does not erase purchase records.</p>
+<p>Google Play and the operating system may process device and diagnostic information depending on your settings. The <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> explains how Google handles its services.</p>
+</section>
+<section>
+<h2>When you contact support</h2>
+<p>We use your reply address and any name, message, attachments, device model, app and OS versions, or steps you provide to answer questions, investigate problems, help with purchases and handle privacy requests. Providing information is voluntary. Missing details may limit our ability to help. Keep original SVG files, passwords, card details and identity documents out of support messages.</p>
+<p>We process these records to perform a contract or take steps you request before a purchase, to meet legal obligations, or for our legitimate interests in answering inquiries and fixing problems. We handle requests in Japan. Email providers including Google may process messages in other countries. We may disclose information as required by law. We do not sell personal information, share it for behavioral advertising or use it to train models.</p>
+<p>Device and account access controls restrict access to support and order records to those who need it. We keep records for as long as needed to resolve requests and provide follow-up support, then delete them. Records required for accounting, legal obligations or disputes are kept for the necessary period.</p>
+</section>
+<section>
+<h2>The support website</h2>
+<p>Reading a copy of this text bundled with the app requires no network connection. When you visit the public pages on GitHub Pages, GitHub logs your IP address for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. We have added no ads, analytics scripts or cookies to these pages. External sites are subject to their providers’ policies.</p>
+</section>
+<section>
+<h2>Your rights and updates</h2>
+<p>Email <a href="mailto:kouminiku@gmail.com">kouminiku@gmail.com</a> to request access, correction, deletion, restriction or portability of information held by the developer, or to object to processing. We may verify your identity as needed and respond under applicable law. You can also complain to your local data protection authority. Please let us know if a child has sent us personal information by mistake.</p>
+<p>When our practices change, we will update this policy and its date, give notice and seek consent where required.</p>
+</section>
+</main>
+<footer>
+<a href="#top">Back to top</a>
+<p><a href="https://alchemis-matsuda.kouminiku.chatgpt.site/about-en">Alchemis Matsuda Engineering</a><br>kouminiku-9900</p>
+</footer>
+</body>
+</html>

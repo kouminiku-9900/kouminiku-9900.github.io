@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>プライバシーポリシー | VFD 16-Bar Watch Face · VFD 16-Bar Artwork</title>
+<style>
+*{box-sizing:border-box}
+html{color-scheme:light dark;background:#f6f9f9;color:#132929;font:100%/1.75 system-ui,-apple-system,sans-serif;overflow-wrap:anywhere}
+body{max-width:46rem;margin:auto;padding:0 clamp(1rem,5vw,2.5rem)}
+header,footer{padding:1.25rem 0}
+header{border-bottom:.15rem solid #10736e}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.1rem;align-items:center}
+nav a{padding:.3rem 0}
+a{color:#006c69;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid currentColor;outline-offset:.2rem}
+[aria-current]{font-weight:750;color:inherit;text-decoration:none}
+h1,h2{line-height:1.4;text-wrap:balance}
+h1{font-size:clamp(1.55rem,4.6vw,2.25rem);margin:1.35rem 0 .5rem;letter-spacing:-.025em}
+h2{font-size:1.18rem;margin:0 0 .5rem}
+section{border-top:1px solid #bdcfce;margin-top:1.5rem;padding-top:1.35rem}
+p,ol{margin:.65rem 0}
+ol{padding-inline-start:1.6rem}
+li{margin:.5rem 0}
+li::marker{color:#006c69;font-weight:bold}
+footer{border-top:1px solid #bdcfce;margin:2rem 0;color:#435f61}
+.meta,footer{font-size:.9rem}
+.meta{color:#435f61}
+@media(prefers-color-scheme:dark){html{background:#0d181b;color:#eff9f8}a,li::marker{color:#86e7db}header{border-color:#68d9cb}section,footer{border-color:#3f5456}.meta,footer{color:#b4cbcb}}
+</style>
+</head>
+<body>
+<header id="top">
+<nav aria-label="関連ページと言語"><a href="support-ja.html">サポート</a> <a href="privacy-ja.html" aria-current="page">プライバシー</a> <a href="sales-ja.html">販売条件</a> <a href="privacy.html" lang="en" hreflang="en">English</a></nav>
+</header>
+<main>
+<h1>プライバシーポリシー</h1>
+<p class="meta">2026年12月14日 更新</p>
+<p>対象は、Wear OS 用文字盤「VFD 16-Bar Watch Face」、スマートフォンと時計用の補助アプリ「VFD 16-Bar Artwork」、および両製品のサポートサイトです。</p>
+<section>
+<h2>開発者とお問い合わせ</h2>
+<p>アルケミス松田エンジニアリングの松田 佳大（開発者名 kouminiku-9900、日本）が、購入対応とサポートに関する情報を管理します。プライバシーに関するお問い合わせや削除のご依頼は <a href="mailto:kouminiku@gmail.com">kouminiku@gmail.com</a> へお寄せください。<a href="https://alchemis-matsuda.kouminiku.chatgpt.site/about">事業者情報</a>もご覧いただけます。</p>
+</section>
+<section>
+<h2>文字盤と音について</h2>
+<p>文字盤は時計から時刻、日付、曜日、バッテリー残量を取得し、選んだ表示設定を使って描画します。画像枠にデータソースを設定した場合は、その画像も表示できます。これらの情報は文字盤から開発者へ送信されません。</p>
+<p><strong>16本のバーは疑似スペアナの装飾アニメーションです。音や再生中の音楽には反応しません。</strong> どちらのアプリもマイクや再生音声にアクセスせず、録音や音声解析も行いません。開発者のアカウント登録、広告、独自のアクセス解析や追跡機能はありません。</p>
+</section>
+<section>
+<h2>スマートフォンで選んだ画像</h2>
+<p>画像の追加は任意です。補助アプリは Android のファイル選択画面で指定した静止 SVG だけを読み、スマートフォン上で検査し、512 × 128 ピクセルの PNG に変換します。クラウド上のファイルを選ぶと、ファイル提供サービスとの間で通信が発生する場合があります。</p>
+<p>プレビューは操作中のメモリーに保持します。元の SVG やその保存場所を補助アプリが永続保存したり、時計に転送したりすることはありません。ファイルは元の保存場所に残ります。</p>
+</section>
+<section>
+<h2>時計への同期と表示範囲</h2>
+<p>スマートフォンで「ウォッチに送る」を押すと、Google Play 開発者サービスの Wear OS Data Layer に、変換した PNG と画像の有無、更新番号を渡します。更新番号は端末の時刻を基に作成し、古い画像への巻き戻りを防ぐために保持します。同期先は同じ Wear OS ネットワークにある対応端末で、複数の時計に届く場合があります。</p>
+<p>通信には暗号化された Bluetooth 接続を使用するほか、Google のクラウドを経由する場合があります。クラウド経由の転送にはエンドツーエンド暗号化が使われ、Bluetooth 接続時も同期データがクラウドにバックアップされる場合があります。詳しくは Google の<a href="https://developer.android.com/training/wearables/data/overview?hl=ja">通信経路の説明</a>と<a href="https://developer.android.com/training/wearables/data/client-types?hl=ja">データの保持に関する説明</a>をご覧ください。</p>
+<p>開発者は画像の同期用サーバーを運営しておらず、選択・同期した画像を受信しません。時計の補助アプリは、受信した画像をアプリ専用領域に保存します。補助アプリをコンプリケーションのデータソースに選ぶと、Wear OS を通じてその文字盤に画像が渡ります。ほかの文字盤や周囲の人にも見える場合があります。秘密にしたい画像は使わないでください。</p>
+</section>
+<section>
+<h2>保存期間と消去方法</h2>
+<p>最新の同期データは差し替えや消去まで保持されます。時計で「時計の画像を消去」を押すと、その時計の保存画像だけが消えます。「スマホから再読込」を押すと、同期中の画像が残っていれば再び表示されます。</p>
+<p>同期する画像も消すには、スマートフォンで「アートワークを消す」を押してください。画像なしの状態と更新番号が同期され、受信した時計の画像が消えます。予約の表示だけでは完了を確認できません。オフラインの時計は再接続し、それぞれの時計で消去を確認してください。</p>
+<p>消去後も古い画像の再表示を防ぐため、更新番号と消去状態が残る場合があります。端末内のアプリデータは各端末の設定から消去できます。同期データが残っていると再取得される場合があります。元の SVG は保存元で別途削除してください。同期サービスのキャッシュやバックアップの保持・削除はサービス提供者が管理します。開発者は端末や同期サービスの画像を遠隔で削除できません。</p>
+</section>
+<section>
+<h2>購入とプラットフォームの情報</h2>
+<p>有料文字盤の決済と購入履歴は Google Play が管理します。注文の確認、返金、会計処理のため、開発者は Google Play が提供する注文番号、商品、日時、金額、地域、支払い・返金状況などを確認する場合があります。アプリはカード番号や Google アカウントのパスワードを取得しません。アンインストールしても購入記録は消えません。</p>
+<p>Google Play や OS は、ご利用の設定に応じて端末情報や動作診断情報などを処理することがあります。Google のサービスには<a href="https://policies.google.com/privacy?hl=ja">Google プライバシーポリシー</a>が適用されます。</p>
+</section>
+<section>
+<h2>メールでのご相談</h2>
+<p>ご連絡いただいた場合、返信先メールアドレス、任意のお名前、本文、添付資料、機種、OS・アプリの版、再現手順などを、回答、不具合調査、購入対応、権利行使への対応に使います。情報提供は任意ですが、必要な情報がない場合は回答や確認が難しいことがあります。元の SVG、パスワード、カード情報、身分証明書を送らないでください。</p>
+<p>情報の取り扱いは、契約の履行と契約前の対応、法令上の義務、または問い合わせ対応や製品の不具合調査という正当な利益を根拠とします。開発者は日本で対応し、メール処理を行う Google などの事業者は日本以外の国でも処理する場合があります。法令に基づく開示を行う場合があります。個人情報の販売、行動広告のための共有、モデル学習への利用はしません。</p>
+<p>端末やアカウントのアクセス制御で、問い合わせ・注文情報へのアクセスを業務上必要な範囲に制限します。対応と継続サポートに必要な間保持し、不要になった情報は削除します。会計・法令対応や紛争解決に必要な記録は、そのために必要な期間に限り保持します。</p>
+</section>
+<section>
+<h2>ウェブサイトの利用</h2>
+<p>アプリ内に同梱した本文の閲覧には通信は不要です。GitHub Pages 上の公開ページを開くと、GitHub がセキュリティのために IP アドレスを記録します。詳しくは<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub のプライバシー声明</a>をご確認ください。開発者はこれらのページに広告、解析用スクリプト、Cookie を設置していません。外部リンク先では各提供者の方針が適用されます。</p>
+</section>
+<section>
+<h2>ご本人の権利と変更のご案内</h2>
+<p>開発者が保有する情報の開示、訂正、削除、利用制限、データの移転、異議申し立てなどは <a href="mailto:kouminiku@gmail.com">kouminiku@gmail.com</a> へご連絡ください。必要な範囲でご本人を確認し、適用法令に従って対応します。管轄の個人情報保護当局に苦情を申し立てることもできます。お子様が誤って個人情報を送った場合もご連絡ください。</p>
+<p>取り扱いを変更した場合は、この文書と更新日を改訂し、必要に応じて通知や同意の手続きを行います。</p>
+</section>
+</main>
+<footer>
+<a href="#top">ページの先頭へ</a>
+<p><a href="https://alchemis-matsuda.kouminiku.chatgpt.site/about">アルケミス松田エンジニアリング</a><br>kouminiku-9900</p>
+</footer>
+</body>
+</html>
