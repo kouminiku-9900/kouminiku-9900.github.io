@@ -23,6 +23,8 @@ section{border-top:1px solid #bdcfce;margin-top:1.5rem;padding-top:1.35rem}
 p,ol{margin:.65rem 0}
 ol{padding-inline-start:1.6rem}
 li{margin:.5rem 0}
+summary{cursor:pointer;color:inherit;text-decoration:underline;text-underline-offset:.2em}
+summary:focus-visible{outline:3px solid currentColor;outline-offset:.2rem}
 li::marker{color:#006c69;font-weight:bold}
 footer{border-top:1px solid #bdcfce;margin:2rem 0;color:#435f61}
 .meta,footer{font-size:.9rem}
@@ -36,8 +38,18 @@ footer{border-top:1px solid #bdcfce;margin:2rem 0;color:#435f61}
 </header>
 <main>
 <h1>Support</h1>
-<p class="meta">Updated 14 December 2026</p>
+<p class="meta">Updated 26 December 2026</p>
 <p>VFD 16-Bar Watch Face is a Wear OS watch face with a glowing digital clock and 16 animated bars. VFD 16-Bar Artwork is the optional free app for adding a static SVG to your watch.</p>
+<section id="editions">
+<h2>If you use the original edition</h2>
+<p>The two editions have the same names but are separate apps on Google Play. Your purchase history, entitlement to the original watch face, settings and images do not transfer automatically. To reinstall your previous purchase, check the app and the Google Account you used to buy it.</p>
+<p>Use the same edition of Artwork on your phone and watch. Only the new phone app includes a mountain sample. Both editions let you choose your own SVG. To remove images synced with the original edition, follow the <a href="#clear">clearing instructions</a> before uninstalling it.</p>
+<details><summary>Identify your edition from a Google Play link</summary>
+<p>Check the package name after “id=” in the link.</p>
+<p>New edition<br>Watch Face &nbsp; <code>com.komi29.vfd16bar</code><br>Artwork &nbsp; <code>com.komi29.vfd16bar.artwork</code></p>
+<p>Original edition<br>Watch Face &nbsp; <code>dev.udzur.retroaudiocapture</code><br>Artwork &nbsp; <code>dev.udzur.retroaudio.artwork</code></p>
+</details>
+</section>
 <section>
 <h2>Do the bars respond to music?</h2>
 <p><strong>The bars do not react to sound or music.</strong> This simulated spectrum repeats a decorative animation. Neither app uses the microphone or playback audio. Changing the display has no effect on playback or volume.</p>
@@ -49,7 +61,7 @@ footer{border-top:1px solid #bdcfce;margin:2rem 0;color:#435f61}
 </section>
 <section>
 <h2>Adding artwork</h2>
-<ol><li>Install VFD 16-Bar Artwork on both your paired Android phone and your watch. The phone app requires Android 8.0 or later. Your watch may require a newer phone OS.</li><li>On your phone, tap “Choose SVG” and select a file you made or have permission to use. Check the preview and tap “Send to watch”.</li><li>Open VFD 16-Bar Artwork on your watch to check that the image arrived.</li><li>Open the image complication in the watch face editor and select VFD 16-Bar Artwork as the data source.</li></ol>
+<ol><li>Install VFD 16-Bar Artwork on both your paired Android phone and your watch. Artwork requires Android 8.0 or later, Wear OS 3 or later and Google Play services. Your watch may require a newer phone OS.</li><li>On your phone, tap “Choose SVG” to select a file you made or have permission to use. In the new edition, you can also tap “Try the mountain sample”. Check the preview and tap “Send to watch”.</li><li>Open VFD 16-Bar Artwork on your watch to check that the image arrived.</li><li>Open the image complication in the watch face editor and select VFD 16-Bar Artwork as the data source.</li></ol>
 <p>Every watch face using that data source shares the same image. Sync may use Google’s cloud.</p>
 </section>
 <section>
@@ -61,14 +73,14 @@ footer{border-top:1px solid #bdcfce;margin:2rem 0;color:#435f61}
 <h2>If artwork does not arrive</h2>
 <p>“Queued for sync” means that the phone has requested sync. Check the connection between devices, the companion on both devices and Google Play services. After reconnecting, tap “Reload from phone” on the watch. If needed, send the image again from your phone.</p>
 </section>
-<section>
+<section id="clear">
 <h2>Clearing and restoring an image</h2>
 <p>“Clear on watch” applies only to that watch. “Reload from phone” can bring the image back if it is still available through sync.</p>
 <p>To remove the image from all synced watches, tap “Clear artwork” on your phone and check each watch after sync. The original SVG stays where you saved it. See the <a href="privacy.html">privacy policy</a> for details.</p>
 </section>
 <section>
 <h2>Reinstalling and requesting refunds</h2>
-<p>Open Google Play on a compatible watch with the Google Account used for the purchase. If asked to pay again, check the account and order history before proceeding. See <a href="https://support.google.com/googleplay/answer/113410?hl=en">reinstallation instructions</a> and <a href="sales.html">purchase terms and refunds</a>.</p>
+<p>Open Google Play on a compatible watch with the Google Account used for the purchase. If asked to pay again, check the edition, account and order history before proceeding. See <a href="https://support.google.com/googleplay/answer/113410?hl=en">reinstallation instructions</a> and <a href="sales.html">purchase terms and refunds</a>.</p>
 </section>
 <section>
 <h2>Need more help?</h2>

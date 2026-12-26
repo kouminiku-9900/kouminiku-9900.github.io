@@ -23,6 +23,8 @@ section{border-top:1px solid #bdcfce;margin-top:1.5rem;padding-top:1.35rem}
 p,ol{margin:.65rem 0}
 ol{padding-inline-start:1.6rem}
 li{margin:.5rem 0}
+summary{cursor:pointer;color:inherit;text-decoration:underline;text-underline-offset:.2em}
+summary:focus-visible{outline:3px solid currentColor;outline-offset:.2rem}
 li::marker{color:#006c69;font-weight:bold}
 footer{border-top:1px solid #bdcfce;margin:2rem 0;color:#435f61}
 .meta,footer{font-size:.9rem}
@@ -36,8 +38,18 @@ footer{border-top:1px solid #bdcfce;margin:2rem 0;color:#435f61}
 </header>
 <main>
 <h1>サポート</h1>
-<p class="meta">2026年12月14日 更新</p>
+<p class="meta">2026年12月26日 更新</p>
 <p>「VFD 16-Bar Watch Face」は、蛍光表示管風のデジタル時計と16本の光るバーを楽しむ Wear OS 用文字盤です。「VFD 16-Bar Artwork」は、お手持ちの静止 SVG を時計に表示するための無料の補助アプリです。</p>
+<section id="editions">
+<h2>旧版をお使いの方へ</h2>
+<p>新版と旧版は名前が同じでも、Google Play では別のアプリです。旧版の購入履歴や購入権、設定、画像は新版に自動で引き継がれません。旧版の文字盤を再インストールする場合は、購入時のアカウントで対象のアプリをご確認ください。</p>
+<p>Artwork はスマートフォンと時計の両方で新版同士、または旧版同士をお使いください。スマートフォン版の Artwork に山のサンプルが入っているのは新版だけです。手持ちの SVG はどちらでも使えます。旧版の同期画像を消したい場合は、旧版をアンインストールする前に<a href="#clear">消去の手順</a>をお試しください。</p>
+<details><summary>Google Play のリンクでアプリを見分ける</summary>
+<p>リンクの「id=」に続く文字列をご確認ください。</p>
+<p>新版<br>Watch Face　<code>com.komi29.vfd16bar</code><br>Artwork　<code>com.komi29.vfd16bar.artwork</code></p>
+<p>旧版<br>Watch Face　<code>dev.udzur.retroaudiocapture</code><br>Artwork　<code>dev.udzur.retroaudio.artwork</code></p>
+</details>
+</section>
 <section>
 <h2>音に反応しますか？</h2>
 <p><strong>音や音楽には反応しません。</strong> 疑似スペアナは用意された動きを繰り返す装飾です。マイクも再生音声も使いません。表示を変えても音楽の再生や音量には影響しません。</p>
@@ -49,7 +61,7 @@ footer{border-top:1px solid #bdcfce;margin:2rem 0;color:#435f61}
 </section>
 <section>
 <h2>画像を追加する</h2>
-<ol><li>ペア設定した Android スマートフォンと時計の両方に「VFD 16-Bar Artwork」をインストールします。スマートフォンは Android 8.0 以上が必要です。時計によっては、より新しい Android が必要です。</li><li>スマートフォンの「SVG を選ぶ」で、ご自身で作成した画像など、利用する権利のあるファイルを選びます。プレビューを確認して「ウォッチに送る」を押します。</li><li>時計の「VFD 16-Bar Artwork」を開き、画像を受信できたか確認します。</li><li>文字盤の編集画面で画像用のコンプリケーションを開き、データソースに「VFD 16-Bar Artwork」を選びます。</li></ol>
+<ol><li>ペア設定した Android スマートフォンと時計の両方に「VFD 16-Bar Artwork」をインストールします。Android 8.0 以降のスマートフォン、Wear OS 3 以降の時計、Google Play 開発者サービスが必要です。時計によっては、より新しい Android が必要です。</li><li>新版ですぐに試すには、スマートフォンで「山のサンプルを選ぶ」を押します。手持ちの画像を使う場合は「SVG ファイルを選ぶ」（旧版は「SVG を選ぶ」）から自作または使用許可のある画像を選びます。プレビューを確認して「時計に送る」（旧版は「ウォッチに送る」）を押します。</li><li>時計の「VFD 16-Bar Artwork」を開き、画像を受信できたか確認します。</li><li>文字盤の編集画面で画像用のコンプリケーション（VFD 16-Bar Watch Face では「文字盤の画像」、旧版は「カスタム画像」）を開き、データソースに「VFD 16-Bar Artwork」を選びます。</li></ol>
 <p>補助アプリは1枚の画像を共有します。複数の文字盤で同じデータソースを選ぶと、どれにも同じ画像が表示されます。接続状況によっては Google のクラウド経由で同期されます。</p>
 </section>
 <section>
@@ -59,16 +71,16 @@ footer{border-top:1px solid #bdcfce;margin:2rem 0;color:#435f61}
 </section>
 <section>
 <h2>画像が届かないとき</h2>
-<p>「同期を予約しました」は、時計への到着を確認した表示ではありません。時計とスマートフォンの接続、両端末の補助アプリ、Google Play 開発者サービスを確認してください。再接続後に時計で「スマホから再読込」を押し、必要ならスマートフォンから送り直してください。</p>
+<p>「送信を受け付けました」（旧版は「同期を予約しました」）と表示されても、時計に届くまで時間がかかる場合があります。時計の Artwork を開き、画像が届いていなければ、端末間の接続と両端末の補助アプリ、Google Play 開発者サービスを確認してください。再接続後に時計で「画像を再読み込み」（旧版は「スマホから再読込」）を押し、必要ならスマートフォンから送り直してください。</p>
 </section>
-<section>
+<section id="clear">
 <h2>画像を消す・戻す</h2>
-<p>「時計の画像を消去」は、その時計だけに適用されます。同期データに画像が残っていれば、「スマホから再読込」で戻せます。</p>
-<p>すべての同期先から画像を消すには、スマートフォンで「アートワークを消す」を押し、各時計で消去を確認してください。元の SVG は保存場所に残ります。詳しくは<a href="privacy-ja.html">プライバシーポリシー</a>をご覧ください。</p>
+<p>「この時計の画像を消す」（旧版は「時計の画像を消去」）は、その時計だけに適用されます。同期データに画像が残っていれば、「画像を再読み込み」（旧版は「スマホから再読込」）で戻せます。</p>
+<p>すべての同期先から画像を消すには、スマートフォンで「同期した画像を消す」（旧版は「アートワークを消す」）を押し、各時計で消去を確認してください。元の SVG は保存場所に残ります。詳しくは<a href="privacy-ja.html">プライバシーポリシー</a>をご覧ください。</p>
 </section>
 <section>
 <h2>再インストールと返金</h2>
-<p>購入時と同じ Google アカウントで、対応する時計の Google Play を開いてください。同じ文字盤で再購入を求められた場合は、決済する前にアカウントと購入履歴をご確認ください。<a href="https://support.google.com/googleplay/answer/113410?hl=ja">再インストールの手順</a>と<a href="sales-ja.html">販売条件・払い戻しの案内</a>もご利用ください。</p>
+<p>購入時と同じ Google アカウントで、対応する時計の Google Play を開いてください。同じ文字盤で再購入を求められた場合は、決済する前にアプリの新旧、アカウント、購入履歴をご確認ください。<a href="https://support.google.com/googleplay/answer/113410?hl=ja">再インストールの手順</a>と<a href="sales-ja.html">販売条件・払い戻しの案内</a>もご利用ください。</p>
 </section>
 <section>
 <h2>解決しない場合</h2>
